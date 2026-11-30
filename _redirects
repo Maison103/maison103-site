@@ -1,3 +1,16 @@
+# Files under /assets/ (PDFs, images) load normally on every division subdomain; must come before the catch-all rules below
+http://fc103.maison103.co/assets/* /assets/:splat 200!
+https://fc103.maison103.co/assets/* /assets/:splat 200!
+http://film103.maison103.co/assets/* /assets/:splat 200!
+https://film103.maison103.co/assets/* /assets/:splat 200!
+http://fuel103.maison103.co/assets/* /assets/:splat 200!
+https://fuel103.maison103.co/assets/* /assets/:splat 200!
+http://m103.maison103.co/assets/* /assets/:splat 200!
+https://m103.maison103.co/assets/* /assets/:splat 200!
+http://mmi103.maison103.co/assets/* /assets/:splat 200!
+https://mmi103.maison103.co/assets/* /assets/:splat 200!
+http://sl103.maison103.co/assets/* /assets/:splat 200!
+https://sl103.maison103.co/assets/* /assets/:splat 200!
 # Subdomain routing - each division gets its own subdomain
 http://sl103.maison103.co/* /sl103.html 200!
 https://sl103.maison103.co/* /sl103.html 200!
