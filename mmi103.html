@@ -12,6 +12,14 @@
 <meta property="og:image" content="https://mmi103.maison103.co/assets/mmi103/demo-poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/mmi103/logo-mark.png">
+<script>
+  // Always open at the top (Safari restores the old scroll position on reload/return, which
+  // landed people at the pricing/footer). Links to a section (#pricing etc.) still jump there.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.addEventListener('pageshow', function () {
+    if (!location.hash) window.scrollTo(0, 0);
+  });
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
