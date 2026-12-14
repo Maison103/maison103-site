@@ -22,7 +22,8 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Inter:wght@400;500;600&display=swap"></noscript>
 <style>
   :root{
     --bg:#050605; --bg2:#0a0d0a; --panel:#0e120e; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
@@ -216,7 +217,7 @@
   /* subtle entrance — content is visible without JS */
   .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
   .rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}
-  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes rise{from{transform:translateY(14px)}to{transform:none}}
   .phones .p1,.phones .p2{animation:float 7s ease-in-out infinite}
   .phones .p2{animation-delay:-3.5s}
   @keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
@@ -248,8 +249,8 @@
       <p class="note">54 engines · 12 life domains · one daily protocol</p>
     </div>
     <div class="phones" aria-hidden="true">
-      <div class="phone p1"><div class="screen"><img src="/assets/mmi103/screen-today.jpg" alt=""></div></div>
-      <div class="phone p2"><div class="screen"><img src="/assets/mmi103/screen-train.jpg" alt=""></div></div>
+      <div class="phone p1"><div class="screen"><img src="/assets/mmi103/screen-today.webp" alt=""></div></div>
+      <div class="phone p2"><div class="screen"><img src="/assets/mmi103/screen-train.webp" alt=""></div></div>
     </div>
   </div>
 </header>
@@ -309,8 +310,8 @@
         <div class="chips"><span class="chip">Auto progression</span><span class="chip">Readiness-based load</span><span class="chip">Volume tracking</span><span class="chip">Deloads</span><span class="chip">Voice set logging</span><span class="chip">Exercise swaps</span><span class="chip">Demo photos</span></div>
       </div>
       <div class="duo" aria-hidden="true">
-        <div class="phone a"><div class="screen"><img src="/assets/mmi103/screen-train.jpg" alt="" loading="lazy"></div></div>
-        <div class="phone b"><div class="screen"><img src="/assets/mmi103/screen-history.jpg" alt="" loading="lazy"></div></div>
+        <div class="phone a"><div class="screen"><img src="/assets/mmi103/screen-train.webp" alt="" loading="lazy"></div></div>
+        <div class="phone b"><div class="screen"><img src="/assets/mmi103/screen-history.webp" alt="" loading="lazy"></div></div>
       </div>
     </div>
 
@@ -322,8 +323,8 @@
         <div class="chips"><span class="chip">Training-aware macros</span><span class="chip">AI photo logging</span><span class="chip">Barcode scan</span><span class="chip">Juice recipes</span><span class="chip">Supplement timing</span><span class="chip">Hydration</span></div>
       </div>
       <div class="duo" aria-hidden="true">
-        <div class="phone a"><div class="screen"><img src="/assets/mmi103/screen-fuel.jpg" alt="" loading="lazy"></div></div>
-        <div class="phone b"><div class="screen"><img src="/assets/mmi103/screen-juice.jpg" alt="" loading="lazy"></div></div>
+        <div class="phone a"><div class="screen"><img src="/assets/mmi103/screen-fuel.webp" alt="" loading="lazy"></div></div>
+        <div class="phone b"><div class="screen"><img src="/assets/mmi103/screen-juice.webp" alt="" loading="lazy"></div></div>
       </div>
     </div>
 
@@ -335,8 +336,8 @@
         <div class="chips"><span class="chip">Readiness score</span><span class="chip">Sleep debt</span><span class="chip">Tonight's plan</span><span class="chip">Wearable sync</span><span class="chip">AI coach</span></div>
       </div>
       <div class="duo" aria-hidden="true">
-        <div class="phone a"><div class="screen"><img src="/assets/mmi103/screen-today.jpg" alt="" loading="lazy"></div></div>
-        <div class="phone b"><div class="screen"><img src="/assets/mmi103/screen-coach.jpg" alt="" loading="lazy"></div></div>
+        <div class="phone a"><div class="screen"><img src="/assets/mmi103/screen-today.webp" alt="" loading="lazy"></div></div>
+        <div class="phone b"><div class="screen"><img src="/assets/mmi103/screen-coach.webp" alt="" loading="lazy"></div></div>
       </div>
     </div>
 
@@ -348,7 +349,7 @@
         <div class="chips"><span class="chip">Estimated 1RM</span><span class="chip">PR tracking</span><span class="chip">Weekly volume</span><span class="chip">Streaks &amp; XP</span></div>
       </div>
       <div class="solo" aria-hidden="true">
-        <div class="phone"><div class="screen"><img src="/assets/mmi103/screen-insights.jpg" alt="" loading="lazy"></div></div>
+        <div class="phone"><div class="screen"><img src="/assets/mmi103/screen-insights.webp" alt="" loading="lazy"></div></div>
       </div>
     </div>
 
@@ -360,7 +361,7 @@
         <div class="chips"><span class="chip">Grooming routines</span><span class="chip">Dog care</span><span class="chip">Home &amp; plants</span><span class="chip">Vehicle service</span><span class="chip">Life planner</span></div>
       </div>
       <div class="solo" aria-hidden="true">
-        <div class="phone"><div class="screen"><img src="/assets/mmi103/screen-care.jpg" alt="" loading="lazy"></div></div>
+        <div class="phone"><div class="screen"><img src="/assets/mmi103/screen-care.webp" alt="" loading="lazy"></div></div>
       </div>
     </div>
 
@@ -375,14 +376,14 @@
       <p>Every exercise in your plan has a start and finish photo, one tap away from the set you're logging.</p>
     </div>
     <div class="ex-grid">
-      <div class="ex"><img src="/assets/mmi103/ex-barbell_back_squat_1.jpg" alt="Back squat, start" loading="lazy"><span>Back squat</span></div>
-      <div class="ex"><img src="/assets/mmi103/ex-barbell_bench_press_1.jpg" alt="Bench press" loading="lazy"><span>Bench press</span></div>
-      <div class="ex"><img src="/assets/mmi103/ex-barbell_deadlift_2.jpg" alt="Deadlift" loading="lazy"><span>Deadlift</span></div>
-      <div class="ex"><img src="/assets/mmi103/ex-pull_up_2.jpg" alt="Pull-up" loading="lazy"><span>Pull-up</span></div>
-      <div class="ex"><img src="/assets/mmi103/ex-hip_thrust_2.jpg" alt="Hip thrust" loading="lazy"><span>Hip thrust</span></div>
-      <div class="ex"><img src="/assets/mmi103/ex-barbell_row_2.jpg" alt="Barbell row" loading="lazy"><span>Barbell row</span></div>
-      <div class="ex"><img src="/assets/mmi103/ex-plank_2.jpg" alt="Plank" loading="lazy"><span>Plank</span></div>
-      <div class="ex"><img src="/assets/mmi103/ex-barbell_back_squat_2.jpg" alt="Back squat, bottom" loading="lazy"><span>Squat · bottom</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-barbell_back_squat_1.webp" alt="Back squat, start" loading="lazy"><span>Back squat</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-barbell_bench_press_1.webp" alt="Bench press" loading="lazy"><span>Bench press</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-barbell_deadlift_2.webp" alt="Deadlift" loading="lazy"><span>Deadlift</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-pull_up_2.webp" alt="Pull-up" loading="lazy"><span>Pull-up</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-hip_thrust_2.webp" alt="Hip thrust" loading="lazy"><span>Hip thrust</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-barbell_row_2.webp" alt="Barbell row" loading="lazy"><span>Barbell row</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-plank_2.webp" alt="Plank" loading="lazy"><span>Plank</span></div>
+      <div class="ex"><img src="/assets/mmi103/ex-barbell_back_squat_2.webp" alt="Back squat, bottom" loading="lazy"><span>Squat · bottom</span></div>
     </div>
   </div>
 </section>
