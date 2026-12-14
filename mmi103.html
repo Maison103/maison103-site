@@ -175,6 +175,15 @@
   .plan li::before{content:"✓";color:var(--green);font-weight:700}
   .plan.best{border-color:var(--green);box-shadow:0 0 0 1px var(--green),0 20px 70px var(--green-glow);background:linear-gradient(180deg,#0f1a12,var(--panel) 60%)}
   .plan .tag{position:absolute;top:-13px;left:26px;background:var(--green);color:#041007;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+  .founding{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin:0 0 30px;padding:24px 28px;border-radius:20px;border:1px solid var(--green);background:linear-gradient(120deg,#10231a,var(--panel) 70%);box-shadow:0 0 50px var(--green-glow)}
+  .founding-tag{flex:none;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#041007;background:var(--green);padding:6px 12px;border-radius:999px}
+  .founding-main{flex:1;min-width:240px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+  .founding-price{font-family:Archivo;font-stretch:80%;font-weight:900;font-size:52px;line-height:1}
+  .founding-price small{font-family:Inter;font-weight:500;font-size:16px;color:var(--muted)}
+  .founding-main p{flex:1;min-width:220px;color:#cfd6cf;font-size:16px}
+  .founding-main b{color:var(--text)}
+  .founding .btn{flex:none}
+  @media(max-width:640px){.founding{padding:22px}.founding .btn{width:100%}}
   .singles{margin-top:26px;border:1px solid var(--line);border-radius:16px;padding:22px 24px;background:var(--panel);text-align:center}
   .singles-title{font-weight:600;font-size:15px;color:var(--text)}
   .singles-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:12px;color:var(--muted);font-size:15px}
@@ -436,6 +445,14 @@
       <div class="eyebrow">Pricing</div>
       <h2>Pick your <span class="g">level.</span></h2>
       <p>Monthly plans. Health and the Planner are included with every package.</p>
+    </div>
+    <div class="founding">
+      <div class="founding-tag">Founding members</div>
+      <div class="founding-main">
+        <div class="founding-price">$99<small>/mo</small></div>
+        <p><b>All-Access $99/mo, locked as long as you stay subscribed.</b> First 100 only. Then $164.99.</p>
+      </div>
+      <a class="btn btn-primary" href="#join">Claim a founding spot</a>
     </div>
     <div class="plans">
       <div class="plan">
