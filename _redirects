@@ -1,8 +1,15 @@
-# Old MMI 103 sub-pages now live as sections of the single MMI 103 page
-/mmi103-engine       https://mmi103.maison103.co/#how      301
-/mmi103-engine.html  https://mmi103.maison103.co/#how      301
-/mmi103-pricing      https://mmi103.maison103.co/#pricing  301
-/mmi103-pricing.html https://mmi103.maison103.co/#pricing  301
+# MMI 103 has one canonical home: the subdomain. Old main-domain addresses 301 there.
+# Host-scoped so the subdomain (which serves mmi103.html internally) is unaffected.
+https://maison103.co/mmi103             https://mmi103.maison103.co/  301!
+https://maison103.co/mmi103.html        https://mmi103.maison103.co/  301!
+https://maison103.co/mmi103-engine      https://mmi103.maison103.co/  301!
+https://maison103.co/mmi103-engine.html https://mmi103.maison103.co/  301!
+https://maison103.co/mmi103-pricing     https://mmi103.maison103.co/  301!
+https://maison103.co/mmi103-pricing.html https://mmi103.maison103.co/ 301!
+http://maison103.co/mmi103              https://mmi103.maison103.co/  301!
+https://www.maison103.co/mmi103         https://mmi103.maison103.co/  301!
+https://www.maison103.co/mmi103.html    https://mmi103.maison103.co/  301!
+
 # Files under /assets/ (PDFs, images) load normally on every division subdomain; must come before the catch-all rules below
 http://fc103.maison103.co/assets/* /assets/:splat 200!
 https://fc103.maison103.co/assets/* /assets/:splat 200!
