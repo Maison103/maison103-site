@@ -57,8 +57,8 @@
   .hero p.lead{font-size:20px;color:#c9d0c9;max-width:540px}
   .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
   .hero .note{margin-top:16px;font-size:14px;color:var(--dim)}
-  .phones{position:relative;height:640px}
-  .phone{position:absolute;width:290px;aspect-ratio:600/1210;border-radius:44px;padding:9px;background:linear-gradient(160deg,#2a2f2a,#0b0d0b 40%,#1a1d1a);box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.07),0 0 80px var(--green-glow)}
+  .phones{position:relative;height:700px}
+  .phone{position:absolute;width:290px;aspect-ratio:600/1316;border-radius:44px;padding:9px;background:linear-gradient(160deg,#2a2f2a,#0b0d0b 40%,#1a1d1a);box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.07),0 0 80px var(--green-glow)}
   .phone .screen{width:100%;height:100%;border-radius:36px;overflow:hidden;background:#000;position:relative}
   .phone .screen img{width:100%;height:100%;object-fit:cover;object-position:top}
   .phone .screen::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:92px;height:26px;border-radius:20px;background:#000;z-index:2}
@@ -66,12 +66,12 @@
   .phones .p2{right:2%;top:70px;transform:rotate(6deg)}
   @media(max-width:980px){
     .hero .wrap{grid-template-columns:1fr}
-    .phones{height:560px;max-width:560px;margin:10px auto 0;width:100%}
+    .phones{height:610px;max-width:560px;margin:10px auto 0;width:100%}
     .phone{width:250px}
   }
   @media(max-width:520px){
     .hero{padding-top:48px}
-    .phones{height:470px}
+    .phones{height:510px}
     .phone{width:205px;border-radius:36px}
     .phone .screen{border-radius:29px}
     .phones .p1{left:0}.phones .p2{right:0;top:56px}
@@ -115,7 +115,7 @@
   .feature p{color:#c3cac3;font-size:18px}
   .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
   .chip{font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);color:#d7ddd7;background:rgba(255,255,255,.02)}
-  .duo{position:relative;height:560px}
+  .duo{position:relative;height:610px}
   .duo .phone{width:255px}
   .duo .a{left:4%;top:20px;transform:rotate(-4deg)}
   .duo .b{right:4%;top:70px;transform:rotate(4deg)}
@@ -124,10 +124,10 @@
   @media(max-width:900px){
     .feature{grid-template-columns:1fr;gap:36px}
     .feature.flip .copy{order:0}
-    .duo{height:500px;max-width:520px;width:100%;margin:0 auto}
+    .duo{height:545px;max-width:520px;width:100%;margin:0 auto}
     .duo .phone{width:215px}.duo .a{left:0}.duo .b{right:0}
   }
-  @media(max-width:520px){.duo{height:420px}.duo .phone{width:178px;border-radius:32px}.duo .phone .screen{border-radius:25px}}
+  @media(max-width:520px){.duo{height:455px}.duo .phone{width:178px;border-radius:32px}.duo .phone .screen{border-radius:25px}}
 
   /* exercise demos */
   .ex-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
