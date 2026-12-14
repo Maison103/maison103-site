@@ -1,3 +1,8 @@
+# Old MMI 103 sub-pages now live as sections of the single MMI 103 page
+/mmi103-engine       https://mmi103.maison103.co/#how      301
+/mmi103-engine.html  https://mmi103.maison103.co/#how      301
+/mmi103-pricing      https://mmi103.maison103.co/#pricing  301
+/mmi103-pricing.html https://mmi103.maison103.co/#pricing  301
 # Files under /assets/ (PDFs, images) load normally on every division subdomain; must come before the catch-all rules below
 http://fc103.maison103.co/assets/* /assets/:splat 200!
 https://fc103.maison103.co/assets/* /assets/:splat 200!
