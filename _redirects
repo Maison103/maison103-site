@@ -26,6 +26,8 @@ https://sl103.maison103.co/assets/* /assets/:splat 200!
 # Subdomain routing - each division gets its own subdomain
 http://sl103.maison103.co/* /sl103.html 200!
 https://sl103.maison103.co/* /sl103.html 200!
+http://mmi103.maison103.co/privacy  /mmi103-privacy.html 200!
+https://mmi103.maison103.co/privacy /mmi103-privacy.html 200!
 http://mmi103.maison103.co/* /mmi103.html 200!
 https://mmi103.maison103.co/* /mmi103.html 200!
 http://m103.maison103.co/* /m103.html 200!
