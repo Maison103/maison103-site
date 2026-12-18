@@ -495,28 +495,11 @@
   <div class="wrap">
     <div class="eyebrow">Get MMI 103</div>
     <h2 style="margin-top:18px">Run your life<br><span class="g">like an athlete.</span></h2>
-    <p>MMI 103 is on the App Store for iPhone and Apple Watch. <a href="https://apps.apple.com/app/id6761935517" style="color:var(--green);font-weight:600">Download it now</a>. On Android? Leave your email and we'll tell you the day it lands.</p>
-    <form class="join-form" name="early-access" method="POST" action="/?joined=1#join" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="early-access">
-      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <div class="join-fields">
-        <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" required></label>
-        <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
-      </div>
-      <fieldset class="platform">
-        <legend>Your phone</legend>
-        <label><input type="radio" name="platform" value="iPhone" required> iPhone</label>
-        <label><input type="radio" name="platform" value="Android"> Android</label>
-      </fieldset>
-      <button class="btn btn-primary" type="submit">Notify me</button>
-      <p class="join-error" role="alert" hidden>We couldn't save that just now. <a class="join-mail" href="mailto:marleyc@maison103.co">Send it by email instead</a> and you're on the list.</p>
-    </form>
-    <div class="join-done" role="status" hidden>
-      <div class="join-check">✓</div>
-      <h3>You're on the list.</h3>
-      <p>We'll email you the day MMI 103 lands on Android.</p>
+    <p>MMI 103 is on the App Store for iPhone and Apple Watch. Founding members lock All-Access at $99/mo, first 100 only.</p>
+    <div class="ctas" style="justify-content:center;margin-top:26px">
+      <a class="btn btn-primary" href="https://apps.apple.com/app/id6761935517">Download on the App Store</a>
     </div>
-    <p class="join-q">Questions? <a href="mailto:marleyc@maison103.co">marleyc@maison103.co</a></p>
+    <p class="join-q">iPhone and Apple Watch. Android is coming. Questions? <a href="mailto:marleyc@maison103.co">marleyc@maison103.co</a></p>
   </div>
 </section>
 
@@ -527,37 +510,6 @@
   </div>
 </footer>
 
-<script>
-  (function () {
-    var form = document.querySelector('.join-form');
-    var done = document.querySelector('.join-done');
-    var err = document.querySelector('.join-error');
-    function showDone() { form.hidden = true; done.hidden = false; }
-    // No-JS fallback lands on /?joined=1#join after Netlify stores the entry.
-    if (/[?&]joined=1/.test(location.search)) showDone();
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var btn = form.querySelector('button[type=submit]');
-      btn.disabled = true; err.hidden = true;
-      fetch('/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams(new FormData(form)).toString()
-      }).then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        showDone();
-      }).catch(function () {
-        // Never lose a sign-up: offer the same details as a pre-filled email.
-        var d = new FormData(form);
-        var body = 'Name: ' + (d.get('name') || '') + '\nEmail: ' + (d.get('email') || '') +
-                   '\nPhone: ' + (d.get('platform') || '');
-        err.querySelector('.join-mail').href = 'mailto:marleyc@maison103.co?subject=' +
-          encodeURIComponent('MMI 103 Android') + '&body=' + encodeURIComponent(body);
-        err.hidden = false; btn.disabled = false;
-      });
-    });
-  })();
-</script>
 
 </body>
 </html>
